@@ -1,5 +1,3 @@
-[TOC]
-
 # ¿Qué es Keycloak y porqué?
 Keycloak es un IdP similar a Cognito que ofrece el servicio de autenticar usuarios a través de su propia base de datos o delegando a otro IdP o proveedor de identidad que use OAuth (como por ejemplo el login con Google).
 
