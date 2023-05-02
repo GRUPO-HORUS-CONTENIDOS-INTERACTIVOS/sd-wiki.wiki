@@ -56,7 +56,7 @@ OBS: En esta opción se requieren configuraciones extras para hacer debug de SPI
         - Add to userinfo: ON
      5. Hacé click en `Save`.
 4. Creá un nuevo usuario, puede ser `user1`
-![add-user.png](https://bitbucket.org/repo/AXy6RAB/images/1704367759-add-user.png)
+![1704367759-add-user](https://user-images.githubusercontent.com/130503134/235749672-65a0833e-94b6-4e00-9162-c39c84fc4897.png)
 5. Navegá al usuario, visitá la pestaña `Credentials` y creale una nueva contraseña. Asegurate que la opción **Temporary** está desmarcada.
 6. Para probar que todo anda bien, podés intentar hacer login con este nuevo usuario utilizando postman haciendo este request:
 ```
@@ -79,8 +79,7 @@ curl --location --request POST 'http://localhost:8180/realms/sd-realm/protocol/o
 --data-urlencode 'password=user1' \
 --data-urlencode 'grant_type=password'
 ```
-
-![postman.png](https://bitbucket.org/repo/AXy6RAB/images/1454607887-postman.png)
+![1454607887-postman](https://user-images.githubusercontent.com/130503134/235749812-3bbdac20-86d5-4af6-8d37-ffa7c9cd5d1b.png)
 
 ## Configuración de sd-backend
 
@@ -132,8 +131,7 @@ REACT_APP_REDIRECT_URI=http://localhost:3000
     - (linux) `> .\kc.bat start-dev --http-port=8180 --spi-authenticator-mec-sso-token-authenticator-mec-sso-server-url=http://localhost:3001/validate_token_capacitacion`
 
 OBS: Se puede hacer debugging agregando el parametro `--debug` e ingresando a IntelliJ e ingrsando ctrl + alt + F5 (Attach Process) y seleccionar el puerto de debugging de Keycloak (probablemente diga algo como QuarkusEntryPoint)
-![image (1).png](https://bitbucket.org/repo/AXy6RAB/images/1066532883-image%20%281%29.png)
-
+![3256948401-intellij-run-jest-from-file](https://user-images.githubusercontent.com/130503134/235750156-2b5977ed-ee69-4e92-b7e1-ee992e4fec07.png)
 
 ## Configuración del theme del login de Keycloak
 Se dispone en un [repositorio](https://bitbucket.org/softwarenatura/sd-keycloak) con el tema para sd y las [configuraciones](https://docs.google.com/document/d/1JIFD_BYAa7pCfY9On5Q5HvJA-nRgmGcDlf1y1mPgpjs/edit?usp=sharing) correspondientes.  
