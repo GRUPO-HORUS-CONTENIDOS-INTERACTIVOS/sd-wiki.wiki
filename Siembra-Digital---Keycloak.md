@@ -36,8 +36,6 @@ OBS: En esta opción se requieren configuraciones extras para hacer debug de SPI
 1. Creá un nuevo realm. En la esquina superior izquierda, hacer click en "Master", add realm con el nombre: `sd-realm`
 
     ![ejemplo cuenta `sd-realm`](https://user-images.githubusercontent.com/130503134/235748564-b2349a29-3364-4064-a7c7-05064634d46d.png)
-![2097134109-add-realm]
-
 
 2. Creá un nuevo cliente, puede ser `sd-backend`
 3. Configurá el cliente con las siguientes opciones:
