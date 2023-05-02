@@ -18,7 +18,8 @@
 5. Luego colocamos en la opción de **MAC Adress Policy** la opción **Include all network adapter and MAC addresses** y presionamos **Next**
 6. Colocar en caracteristicas de la VM:
 
-![1523554580-Screenshot from 2022-09-06 14-43-23_2](https://user-images.githubusercontent.com/130503579/235761165-06d6cabb-966b-4dec-825d-6456a5a82be2.png)
+
+![1699208816-Screenshot from 2022-09-06 14-44-31_2](https://user-images.githubusercontent.com/130503579/235761374-0a4950c6-7fac-46c3-a2eb-7ef11306757e.png)
 
 
 - RAM: 4096
