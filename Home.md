@@ -7,10 +7,10 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 ## Índice ##
 
 * [Conceptos Generales](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/conceptos_generales)
-* [Arquitectura General](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/arquitectura.md)
-* [Configuraciones de Test-Revisión](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/test-revision_config.md)
-* [Configuraciones de Carga](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/carga_config.md)
-* [Configuraciones de Preproducción](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/preprod_config.md)
+* [Arquitectura General](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/arquitectura)
+* [Configuraciones de Test-Revisión](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/test-revision_config)
+* [Configuraciones de Carga](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/carga_config)
+* [Configuraciones de Preproducción](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/preprod_config)
 * [Configuraciones de Entrenamiento](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/entrenamiento_config.md)
 * [Configuraciones de Producción](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/produccion_config.md)
 * [Monitoreo del sistema](https://bitbucket.org/softwarenatura/sd-wiki/wiki/monitoreo_del_sistema)
