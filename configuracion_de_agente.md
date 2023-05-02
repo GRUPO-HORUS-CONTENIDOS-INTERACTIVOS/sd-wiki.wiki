@@ -121,7 +121,6 @@ Para agregar un widget explorador de métricas a un panel
 
 7. Clicar en actualizar.
 8. La información de la instancia agregada en el json anterior (Jenkins server) será visible en el widget de uso de memoria RAM.
-
-![Uso de memoria RAM](img/widget_memoria_ram.png)
+![widget_memoria_ram](https://user-images.githubusercontent.com/130503134/235758069-e8526b50-c360-4613-aebd-39a484aff218.png)
 
 9. Si está satisfecho con el widget explorador y el panel, elija Save dashboard (Guardar panel).
