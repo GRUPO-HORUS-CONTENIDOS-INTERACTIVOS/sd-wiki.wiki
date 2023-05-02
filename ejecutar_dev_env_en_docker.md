@@ -200,7 +200,7 @@ Los volúmenes son el mecanismo preferido para conservar los datos generados y u
 
 Ej: 
 
-![Uso de memoria RAM](img/code.png)
+![code](https://user-images.githubusercontent.com/130503134/235755965-17207ccf-6e3e-4f8c-a6f4-9fb05f9f025d.png)
 
 Descripción:
 
