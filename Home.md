@@ -55,7 +55,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Repositorio de scripts](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-script-inserts)
 * [Pasos para ejecutar script de carga de datos y id_tags](https://docs.google.com/document/d/1RB2u25yRl3rSKP2hj2W7CUnbOx0AB0szEjzw4bTYBNU/edit?usp=sharing)
 * [Generar migracion año a año](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Migracion-a%C3%B1o-a-a%C3%B1o)
-* [Como generar scripts de migracion](https://bitbucket.org/softwarenatura/sd-wiki/wiki/How%20to%20write%20scripts)
+* [Como generar scripts de migracion](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/generar_scripts_de_migracion)
 
 ### Performance Tests ###
 * [Pruebas con Jmeter](https://docs.google.com/document/d/1QVgP21qv-JtaKnwM1uXPYjph9l0_bZY49wlRm0jvSfo/edit?usp=sharing)
@@ -66,23 +66,23 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Instalación de Matomo en local](https://docs.google.com/document/d/1onttnto-L7b1S7k0tl3N6DBeU5uTRpPBI3g0hZKBzX8/edit#)
 
 ## Configuraciones on-premise ##
-* [Servidor All-in-One MEC](https://bitbucket.org/softwarenatura/sd-wiki/wiki/All-in-One%20MEC)
-* [Postfix local + AWS SES](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Configurar%20local%20Postfix%20+%20AWS%20SES%20Relay)
-* [Configuraciones de Zabbix](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Instalar%20y%20configurar%20Zabbix)
-* [Configuraciones para replicación de Base de Datos](https://bitbucket.org/softwarenatura/sd-wiki/wiki/replicacion_base_de_datos)
-* [Configuraciones para Nginx](https://bitbucket.org/softwarenatura/sd-wiki/wiki/configuracion_nginx)
-* [Configuraciones de BareOS](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Instalaci%C3%B3n%20de%20BareOS%20MEC)
-* [Configuraciones de Graylog](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Configuraci%C3%B3n%20de%20Graylog)
+* [Servidor All-in-One MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/all_in_one_mec)
+* [Postfix local + AWS SES](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Configurar-local-Postfix---AWS-SES-Relay)
+* [Configuraciones de Zabbix](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Instalar-y-configurar-Zabbix)
+* [Configuraciones para replicación de Base de Datos](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/replicacion_base_de_datos)
+* [Configuraciones para Nginx](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/configuracion_nginx)
+* [Configuraciones de BareOS](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Instalaci%C3%B3n-de-BareOS-MEC)
+* [Configuraciones de Graylog](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Configuraci%C3%B3n-de-Graylog)
 
 ## Documentación ##
 * [Autenticación SD](https://docs.google.com/document/d/1dcy0KxyG4xZT7zoEjSL-BOOI9M1XXo5zh3OyFe3yeXA/edit?usp=sharing)
-* [Certificado siembradigital.com.py](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Certificado%20SSL%20siembradigital.com.py)
-* [Siembra en el MEC](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Siembra%20en%20el%20MEC)
-* [Máquina virtual Capacitación](https://bitbucket.org/softwarenatura/sd-wiki/wiki/vm_de_capacitacion)
-* [Como hacer un deploy(Siembra MEC y Siembra Cloud)](https://bitbucket.org/softwarenatura/sd-wiki/wiki/DeploysCloudyMEC)
+* [Certificado siembradigital.com.py](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Certificado-SSL-siembradigital.com.py)
+* [Siembra en el MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Siembra-en-el-MEC)
+* [Máquina virtual Capacitación](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/vm_de_capacitacion)
+* [Como hacer un deploy(Siembra MEC y Siembra Cloud)](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Deploys_Cloud_MEC)
 
 ## Soporte ##
-* [Jenkins ABM Usuarios](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/jenkins_ABM.md)
+* [Jenkins ABM Usuarios](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/jenkins_ABM)
 
 ## Siembra Inteligente ##
 
