@@ -4,7 +4,8 @@ En este documento presentamos los detalles de los tests de consistencia de datos
 
 La Figura 1 presenta el esquema general para la realización de tests de consistencia de datos. Dichos tests son realizados para cada una de las tablas de hechos y dimensionales almacenadas en el DW. El script SQL generado sobre la BD de SD genera como resultado una tabla (archivo CSV) que contiene los datos que deberían estar almacenados en la tabla dimensional o de hecho correspondiente en el DW. Por otro lado, el script SQL generado sobre el DW consiste en una consulta que recupera los datos tal cual se encuentran almacenados en la tabla correspondiente en el DW. En los apartados presentados a continuación, se presentarán en detalles los tests de consistencia realizados junto con los scripts SQL y Jobs (AWS Glue) utilizados para el efecto.
 
-![Screen Shot 2021-12-17 at 11.33.54.png](https://bitbucket.org/repo/AXy6RAB/images/334431876-Screen%20Shot%202021-12-17%20at%2011.33.54.png)
+![334431876-Screen Shot 2021-12-17 at 11 33 54](https://user-images.githubusercontent.com/130503579/235765152-5d249cd2-ef36-48ca-a9ef-67fb1ad4afba.png)
+
 
 **Figura 1.** Esquema para el test de consistencia de datos entre DW y BD de Siembra Digital.
 
