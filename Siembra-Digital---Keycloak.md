@@ -118,9 +118,9 @@ Ejemplo <FE_URI> con URI http://localhost:3000
 REACT_APP_REDIRECT_URI=http://localhost:3000
 ```
 ## Como levantar SSO en local
-1. Instalar proyecto [mec-mock-app](https://bitbucket.org/softwarenatura/mec-mock-app/src/master/)
+1. Instalar proyecto [mec-mock-app](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/mec-mock-app)
 2. Crear usuario en Keycloak que exista en el proyecto Mec mock. Ejemplo: MF111111 y que exista en la BD de CEDI
-3. Clonar el repositorio [keycloak-custom-spis](https://bitbucket.org/softwarenatura/keycloak-custom-spis/src/master/)
+3. Clonar el repositorio [keycloak-custom-spis](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/keycloak-custom-spis)
 4. Hacer un clean y package para generar el archivo `keycloak-sha1.jar`
 5. Copiar el .jar en la carpeta `providers` de la instalación de Keycloak
 6. Crear el Authentication Flow llamado `MEC FLOW`
@@ -135,7 +135,7 @@ OBS: Se puede hacer debugging agregando el parametro `--debug` e ingresando a In
 ![3256948401-intellij-run-jest-from-file](https://user-images.githubusercontent.com/130503134/235750156-2b5977ed-ee69-4e92-b7e1-ee992e4fec07.png)
 
 ## Configuración del theme del login de Keycloak
-Se dispone en un [repositorio](https://bitbucket.org/softwarenatura/sd-keycloak) con el tema para sd y las [configuraciones](https://docs.google.com/document/d/1JIFD_BYAa7pCfY9On5Q5HvJA-nRgmGcDlf1y1mPgpjs/edit?usp=sharing) correspondientes.  
+Se dispone en un [repositorio](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-keycloak-theme) con el tema para sd y las [configuraciones](https://docs.google.com/document/d/1JIFD_BYAa7pCfY9On5Q5HvJA-nRgmGcDlf1y1mPgpjs/edit?usp=sharing) correspondientes.  
 
 ## Configuración de Keystore para certificados HTTPS
 
