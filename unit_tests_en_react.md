@@ -46,15 +46,15 @@ Así como al ejecutar el test suite se puede usar expresiones regulares.
 
 ### Ejecutar usando IntelliJ (recomendado)
 
-Para ejecuar todos los tests se puede configurar el runner https://www.jetbrains.com/help/idea/running-unit-tests-on-jest.html
+Para ejecutar todos los tests se puede configurar el runner https://www.jetbrains.com/help/idea/running-unit-tests-on-jest.html
 
 Para ejecutar un solo test suite
 
-![intellij-run-jest-from-file.png](https://bitbucket.org/repo/AXy6RAB/images/3256948401-intellij-run-jest-from-file.png)
+![3256948401-intellij-run-jest-from-file](https://user-images.githubusercontent.com/130503134/235758598-27bc0834-ae73-4851-9999-cfe5490d3f4d.png)
 
 Para ejecutar un solo test case
 
-![intellij-run-jest-from-test-case.png](https://bitbucket.org/repo/AXy6RAB/images/3163675415-intellij-run-jest-from-test-case.png)
+![3163675415-intellij-run-jest-from-test-case](https://user-images.githubusercontent.com/130503134/235758788-e6fec612-e4a2-4cdd-bf50-a3f6a3105fcf.png)
 
 En cualquiera de estos casos se tiene la opción para correr en modo debug.
 
@@ -65,13 +65,13 @@ Abrir `Extensions Marketplace` presionando `Ctrl+Shift+X` e instalar `Jest` de `
 
 Abrir `Extension Settings` del plugin y habilitar el `Debug Mode`
 
-![vscode-jest-configure-plugin.png](https://bitbucket.org/repo/AXy6RAB/images/2785162127-vscode-jest-configure-plugin.png)
+![2785162127-vscode-jest-configure-plugin](https://user-images.githubusercontent.com/130503134/235758848-7f6aedbd-1167-45a6-888e-dfa5533c96d8.png)
 
 Los tests se ejecutan automáticamente cuando se guardan los cambios en los archivos.
 
 Si un test falla aparece un botón encima del test fallido para ejecutar ese test en modo debug.
 
-![vscode-jest-debug.png](https://bitbucket.org/repo/AXy6RAB/images/3124615637-vscode-jest-debug.png)
+![3124615637-vscode-jest-debug](https://user-images.githubusercontent.com/130503134/235758922-8f7e720c-d523-4ec6-82c1-92d97e097dcb.png)
 
 ### Convenciones al escribir los tests
 
