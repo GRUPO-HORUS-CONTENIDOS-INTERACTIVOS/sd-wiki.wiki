@@ -101,7 +101,7 @@ Si el contenedor de Base de Datos en Docker se detiene o elimina, todos los dato
         por lo que el path deberia quedar similar a: C:\Users\{YOUR_USER}\Desktop\docker-mysql-data
     
 
-Esto es posible gracias a la herramienta **volume** de docker,  que es explicado en [Conceptos y definiciones de Docker, docker compose, volumenes y herramientas que son utilizadas para el ambiente dockerizado](https://bitbucket.org/softwarenatura/sd-wiki/wiki/ejecutar_dev_env_en_docker#conceptos-docker). 
+Esto es posible gracias a la herramienta **volume** de docker,  que es explicado en [Conceptos y definiciones de Docker, docker compose, volumenes y herramientas que son utilizadas para el ambiente dockerizado](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ejecutar_dev_env_en_docker#conceptos-docker). 
 
 **KEYCLOAK_SPI_PATH**
 En esta variable, se debe indicar el path en donde se encuentra el archivo **.jar** del SPI generado.
