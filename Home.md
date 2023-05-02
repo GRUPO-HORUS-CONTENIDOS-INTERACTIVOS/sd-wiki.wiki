@@ -52,7 +52,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 
 
 ### Flyway Migrations y Scripts###
-* [Repositorio de scripts](https://bitbucket.org/softwarenatura/sd-script-inserts/src/master/)
+* [Repositorio de scripts](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-script-inserts)
 * [Pasos para ejecutar script de carga de datos y id_tags](https://docs.google.com/document/d/1RB2u25yRl3rSKP2hj2W7CUnbOx0AB0szEjzw4bTYBNU/edit?usp=sharing)
 * [Generar migracion año a año](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Migracion%20a%C3%B1o%20a%20a%C3%B1o)
 * [Como generar scripts de migracion](https://bitbucket.org/softwarenatura/sd-wiki/wiki/How%20to%20write%20scripts)
