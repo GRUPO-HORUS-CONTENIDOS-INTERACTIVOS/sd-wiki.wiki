@@ -1,4 +1,4 @@
-# All in One MEC
+# Servidor All-in-One MEC
 
 # Requisitos #
 * Ubuntu 20.04 LTS
