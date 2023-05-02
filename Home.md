@@ -6,7 +6,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 
 ## Índice ##
 
-* [Conceptos Generales](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/conceptos_generales.md)
+* [Conceptos Generales](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/conceptos_generales)
 * [Arquitectura General](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/arquitectura.md)
 * [Configuraciones de Test-Revisión](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/test-revision_config.md)
 * [Configuraciones de Carga](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/carga_config.md)
