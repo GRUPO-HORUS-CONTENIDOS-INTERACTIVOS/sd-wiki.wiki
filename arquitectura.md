@@ -1,7 +1,7 @@
 # Arquitectura del Proyecto
 En el presente apartado se describe la arquitectura de componentes del proyecto.
 
-![Diagrama General](img/diagrama-arquitectura.jpeg)
+![Diagrama General](img/diagrama-arquitectura.jpeg) // Para las img crear la carpeta en el directorio raiz y linkear
 
 ## EC2
 ---
