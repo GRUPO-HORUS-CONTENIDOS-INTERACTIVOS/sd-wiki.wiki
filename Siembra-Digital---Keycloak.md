@@ -42,7 +42,8 @@ OBS: En esta opción se requieren configuraciones extras para hacer debug de SPI
     1. En el campo **Valid Redirect URIs** agregá las URLs donde van a estar corriendo tus aplicaciones localmente (tanto backend como front-end):
         - http://localhost:8080/*
         - http://localhost:3000/*
-> **Nota:** Es super importante agregar el `*` al final de cada URL.
+    > **Nota:** Es super importante agregar el `*` al final de cada URL.
+
     2. En el campo **Web Origins** agregá la URL: `+`
     3. Hacé click en `Save`.
     4. Hacé click en la pestaña `Mappers` y creá un nuevo mapper:
