@@ -120,7 +120,8 @@ Para agregar un widget explorador de métricas a un panel
 > Los **"..."** al frente de los **id de instancias** significan que se utilizará los parámetros que se especifican inicialmente, es decir, **"CWAgent", "mem_used_percent", "InstanceId"**, esto para no repetir en cada instancia a agregar en la métrica.
 
 7. Clicar en actualizar.
-8. La información de la instancia agregada en el json anterior (Jenkins server) será visible en el widget de uso de memoria RAM.
+8. La información de la instancia agregada en el json anterior (Jenkins server) será visible en el widget de uso de memoria RAM. 
+
 ![widget_memoria_ram](https://user-images.githubusercontent.com/130503134/235758069-e8526b50-c360-4613-aebd-39a484aff218.png)
 
 9. Si está satisfecho con el widget explorador y el panel, elija Save dashboard (Guardar panel).
