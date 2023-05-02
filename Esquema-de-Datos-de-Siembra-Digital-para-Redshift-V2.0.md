@@ -1,4 +1,4 @@
-# Esquema de la Base de Datos para el Data Warehouse de Siembra Inteligente V2.0#
+# Esquema de la Base de Datos para el Data Warehouse de Siembra Inteligente V2.0 #
 
 A continuación se presenta el esquema de la base de datos utilizado para el data warehouse (Redshift) de Siembra inteligente. Este esquema permite proveer datos para los reportes de Siembra Inteligente.
 
