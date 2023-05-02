@@ -15,11 +15,11 @@ Las alertas que configuramos son:
 
 ### CPU Utilization ###
 
-![CPU Utilization](https://bitbucket.org/repo/AXy6RAB/images/2251905808-console.aws.amazon.com_ec2_v2_home_region=us-east-1.png)
+![2251905808-console aws amazon com_ec2_v2_home_region=us-east-1](https://user-images.githubusercontent.com/130503134/235757438-57625bfb-d81c-4af7-82bb-13146c6d3441.png)
 
 ### Status check failed (either) ###
 
-![Status check failed (either)](https://bitbucket.org/repo/AXy6RAB/images/2091065241-console.aws.amazon.com_ec2_v2_home_region=us-east-1%20%281%29.png)
+![2091065241-console aws amazon com_ec2_v2_home_region=us-east-1 (1)](https://user-images.githubusercontent.com/130503134/235757529-7735dccd-3314-4ede-9a2e-bcd51bb41f8d.png)
 
 ## Target groups de ELB ##
 
