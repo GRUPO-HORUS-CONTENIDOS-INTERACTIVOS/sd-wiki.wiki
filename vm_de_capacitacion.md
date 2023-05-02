@@ -13,12 +13,13 @@
 1. Descargar la máquina virtual del link proveído anteriormente
 2. Entrar a VirtualBox.
 3. En "Tools" se busca la opción Import e importamos la VM.
-![Screenshot from 2022-09-06 14-43-23_2.png](https://bitbucket.org/repo/AXy6RAB/images/1523554580-Screenshot%20from%202022-09-06%2014-43-23_2.png)
+![1523554580-Screenshot from 2022-09-06 14-43-23_2](https://user-images.githubusercontent.com/130503579/235761165-06d6cabb-966b-4dec-825d-6456a5a82be2.png)
 4. Seleccionamos la VM **SiembraOnPremiseCP.ova** y presionamos **Next**
 5. Luego colocamos en la opción de **MAC Adress Policy** la opción **Include all network adapter and MAC addresses** y presionamos **Next**
 6. Colocar en caracteristicas de la VM:
 
-![Screenshot from 2022-09-06 14-44-31_2.png](https://bitbucket.org/repo/AXy6RAB/images/1699208816-Screenshot%20from%202022-09-06%2014-44-31_2.png)
+![1523554580-Screenshot from 2022-09-06 14-43-23_2](https://user-images.githubusercontent.com/130503579/235761165-06d6cabb-966b-4dec-825d-6456a5a82be2.png)
+
 
 - RAM: 4096
 - CPU: 2
