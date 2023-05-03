@@ -5,7 +5,7 @@ Trabajo realizado sobre el ticket [SD-7304](https://softwarenatura.atlassian.net
 ## Diagramas
 
 - Documentación de la arquitectura propuesta para lograr el reporte de Desempeño:
-[High-level architecture DS in AWS | Lucidchart](https://lucid.app/lucidchart/invitations/accept/inv_e20598a9-18db-4fb1-ad51-bea9a33ea1a7)
+[High-level architecture DS in AWS | Lucidchart](https://drive.google.com/drive/folders/12Mf6BoscjGVdZ1IUQsdhV0c-5JhSpc1A)
 - Pasos en el proceso de ETL [Siembra Inteligente Data Science](https://miro.com/app/board/o9J_l3huTWY=/)
 
 
