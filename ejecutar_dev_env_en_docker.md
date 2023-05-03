@@ -58,8 +58,8 @@ Detalles sobre pasos post-instalación en el [enlace.](https://docs.docker.com/e
 ## 2. Clonar los repositorios de los servicios:
 - [sd-backend](https://bitbucket.org/softwarenatura/sd-backend/src/master/)
 - [sd-ui](https://bitbucket.org/softwarenatura/sd-ui/src/master/)
-- [mec-mock-app](https://bitbucket.org/softwarenatura/mec-mock-app/src) 
-- [sd-docker](https://bitbucket.org/softwarenatura/sd-docker/src/master/)
+- [mec-mock-app](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/mec-mock-app) 
+- [sd-docker](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-docker)
 
 ## 3. Configuraciones - Docker Compose:
 El archivo de docker compose se encuentra en el repositorio de **sd-docker**. El docker compose contiene 5 servicios a ser creados y ejecutados: 
