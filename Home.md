@@ -46,7 +46,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Cambiar conexion HTTPS por SSH en Bitbucket](https://docs.google.com/document/d/1zbBhZdnX5Yr5IxAiHXjc0rzk57dOMWsf/edit?usp=sharing&ouid=117442488920834058518&rtpof=true&sd=true)
 * [Docker](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Docker-FE-y-BE)
 * [Onboarding CEDI/SD](https://docs.google.com/presentation/d/1KRmZr94SSl1JcDw4XDvpMt3qtiLbI6fq/edit#slide=id.p1)
-* [Crear usuario administrador](https://docs.google.com/document/d/1_qEWmfu728agZ72_s_UTGpnN0rmyqKrg2kM4sgnXUN4)
+* [Crear usuario administrador](https://docs.google.com/document/d/1koZ5L59eqya9iK3y-47haQ1K-OdMjSl1/edit)
 * [Entorno dev Dockerizado](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ejecutar_dev_env_en_docker)
 
 
