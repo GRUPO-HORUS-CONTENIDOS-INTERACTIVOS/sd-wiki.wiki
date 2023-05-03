@@ -2,7 +2,7 @@
 Siembra Inteligente - update 28/10/2011
 
 ## Resumen ##
-Los datos siguen el siguiente flujo según cada [enviromenent](https://lucid.app/lucidchart/a8e97e81-0cee-408e-b1a2-6b051acc8841/edit?invitationId=inv_a13d3782-b740-4846-a359-97e936b1e1e7) 
+Los datos siguen el siguiente flujo según cada [enviromenent](https://drive.google.com/file/d/1wqmm6ExJ-26kQDBni7KfLH1odG6CI01g/view?usp=share_link) 
 
 La esquematización del origen de los datos (base de datos SD) y como son representados en el Data Warehouse SI se encuentran en el siguiente [enlace](https://lucid.app/lucidchart/c58db019-bfd7-4636-ab6e-c213cde64552/edit?viewport_loc=-7%2C128%2C1350%2C674%2C3vJmdc-y-mET&invitationId=inv_5473bf08-8619-4b7d-9f0d-2849ed0ccd5d)
 
