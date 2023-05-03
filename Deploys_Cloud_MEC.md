@@ -21,13 +21,13 @@
         * Ingresar a las variables creadas solo para el job. Ej: Variables de entorno para el deploy del FE de carga:
 
         
-![2283794084-image9](https://user-images.githubusercontent.com/130503579/236023544-3af33345-d11f-4704-8ae1-8a1099051e3c.png)
+           ![2283794084-image9](https://user-images.githubusercontent.com/130503579/236023544-3af33345-d11f-4704-8ae1-8a1099051e3c.png)
 
        
         * Ingresamos a la carpeta de las credenciales globales del job:
         
          
-![3307338515-image1](https://user-images.githubusercontent.com/130503579/236023594-edc47e8b-eeb9-49ee-bc5f-a8143630309e.png)
+           ![3307338515-image1](https://user-images.githubusercontent.com/130503579/236023594-edc47e8b-eeb9-49ee-bc5f-a8143630309e.png)
  
 
         * A partir de aquí podemos tomar 2 caminos:
