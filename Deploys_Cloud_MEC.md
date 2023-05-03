@@ -111,6 +111,8 @@
  
 
     * Luego de actualizar las variables podemos realizar la construcción  del contenedor colocando el tag y el ambiente a crear.
+
+
           ![1591738707-image10](https://user-images.githubusercontent.com/130503579/236024829-57d5c4e2-c91d-4098-b39b-869ae9a684d1.png)
 
    
