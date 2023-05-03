@@ -194,4 +194,4 @@ Si bien podemos sobrevivir usando `logger` o `System.out`, muchas veces es más 
 
 # Documentación histórica, links y anexos
 
-Visitar [documentación histórica, links y anexos](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Documentaci%C3%B3n%20hist%C3%B3rica,%20links%20y%20anexos%20sobre%20uso%20del%20Keycloak)
+Visitar [documentación histórica, links y anexos](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Documentaci%C3%B3n-hist%C3%B3rica,-links-y-anexos-sobre-uso-del-Keycloak)
