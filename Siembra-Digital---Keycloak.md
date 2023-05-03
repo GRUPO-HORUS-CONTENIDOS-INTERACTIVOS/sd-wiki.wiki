@@ -135,7 +135,7 @@ OBS: Se puede hacer debugging agregando el parametro `--debug` e ingresando a In
 ![3256948401-intellij-run-jest-from-file](https://user-images.githubusercontent.com/130503134/235750156-2b5977ed-ee69-4e92-b7e1-ee992e4fec07.png)
 
 ## Configuración del theme del login de Keycloak
-Se dispone en un [repositorio](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-keycloak-theme) con el tema para sd y las [configuraciones](https://docs.google.com/document/d/1JIFD_BYAa7pCfY9On5Q5HvJA-nRgmGcDlf1y1mPgpjs/edit?usp=sharing) correspondientes.  
+Se dispone en un [repositorio](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-keycloak-theme) con el tema para sd y las [configuraciones](https://docs.google.com/document/d/1SFDz3s4tOU80bkDDAa3SxAd7uT-OgWJ8/edit?usp=share_link&ouid=117442488920834058518&rtpof=true&sd=true) correspondientes.  
 
 ## Configuración de Keystore para certificados HTTPS
 
