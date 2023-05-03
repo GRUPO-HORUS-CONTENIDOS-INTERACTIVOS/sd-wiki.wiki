@@ -3,7 +3,7 @@ Esta documentación se divide en dos áreas, cada una con un enfoque diferente y
 
 1. [Cómo iniciar Siembra Digital utilizando Docker.](#markdown-header-iniciar-siembra-digital-utilizando-docker)
 
-2. [Conceptos y definiciones de Docker, docker compose, volumenes y herramientas que son utilizadas para el ambiente dockerizado.](#markdown-header-conceptos-docker)
+2. [Conceptos y definiciones de Docker, docker compose, volumenes y herramientas que son utilizadas para el ambiente dockerizado.](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ejecutar_dev_env_en_docker#conceptos-docker)
 
 
 Para fines de mejor distribución del contenido de esta documentación, se describen inicialmente los pasos y configuraciones necesarias para ejecutar los servicios de Siembra Digital dentro de docker.
