@@ -59,8 +59,8 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 
 ### Performance Tests ###
 * [Pruebas con Jmeter](https://docs.google.com/document/d/1QVgP21qv-JtaKnwM1uXPYjph9l0_bZY49wlRm0jvSfo/edit?usp=sharing)
-* [Instalación de JProfiler local](https://docs.google.com/document/d/1fIBF-VCAOXt3megMxJmsZyola1MAlfB3u2IiO7meD5s/edit?usp=sharing)
-* [Conexión de JProfiler con la JVM de la instancia de testing](https://docs.google.com/document/d/1KpouP0T5eNbKYGHGNLqUZ0WSK6bd90_2nE5D5vmYuug/edit)
+* [Instalación de JProfiler local](https://docs.google.com/document/d/1JTqZZBv_iDcezAVxebcN1ubs40D_BAvX/edit)
+* [Conexión de JProfiler con la JVM de la instancia de testing](https://docs.google.com/document/d/1FQ2_i2uw-YwYnhUNvDeHvJ-ctTSiq4xy/edit)
 
 ### Analytics ###
 * [Instalación de Matomo en local](https://docs.google.com/document/d/1onttnto-L7b1S7k0tl3N6DBeU5uTRpPBI3g0hZKBzX8/edit#)
