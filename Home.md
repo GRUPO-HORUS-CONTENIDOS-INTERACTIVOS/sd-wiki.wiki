@@ -95,7 +95,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Test de Consistencia entre el esquema Google Analytics y el Data Warehouse](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-consistencia-entre-el-esquema-de-Google-Analytics-y-el-Data-Warehouse)
 * [Test de consistencia de datos para el esquema del DW (V2.0 para ELT)](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-consistencia-de-datos-para-el-esquema-del-DW-(V2.0-para-ELT))
 * [Control de Calidad en Pipelines de ETL y Data Warehouse](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Control-de-Calidad-en-Pipelines-de-ETL-y-Data-Warehouse)
-* [Implementacion de Reporte NLP con ElasticSearch](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Emplementaci%C3%B3n%20de%20reportes%20NLP)
+* [Implementacion de Reporte NLP con ElasticSearch](https://docs.google.com/document/d/1aiLjvPIy4A9IRzVh8Y_2XOa5dnaUj284/edit)
 
 
 Deprecados
