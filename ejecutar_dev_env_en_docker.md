@@ -1,7 +1,7 @@
 # Entorno de desarrollo Dockerizado
 Esta documentación se divide en dos áreas, cada una con un enfoque diferente y específico:
 
-1. [Cómo iniciar Siembra Digital utilizando Docker.](#markdown-header-iniciar-siembra-digital-utilizando-docker)
+1. [Cómo iniciar Siembra Digital utilizando Docker.](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ejecutar_dev_env_en_docker#iniciar-siembra-digital-utilizando-docker)
 
 2. [Conceptos y definiciones de Docker, docker compose, volumenes y herramientas que son utilizadas para el ambiente dockerizado.](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ejecutar_dev_env_en_docker#conceptos-docker)
 
