@@ -38,7 +38,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Instalar WSL2 + Ubuntu](https://docs.google.com/document/d/1v4YilYrXTQ1F3mKRYoBrKJDozvNgjflURubh4qnBxWQ/edit#)
 * [Instalación de Keycloak local](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Siembra-Digital---Keycloak)
 * [Levantar FE local con AWS para MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Levantar-FE-local-con-AWS-para-MEC)
-* [Pasar cambios de master a sd-mec](https://docs.google.com/document/d/1FqKy1VLAiiy4_gfeQ8wQfbVoGisR0xNPEOwPRC4UGY0/edit?usp=sharing)
+* [Pasar cambios de master a sd-mec](https://docs.google.com/document/d/1yED4IoFsAquqbyHaHtStxJkNcBHlmGX3/edit)
 * [Crear usuarios masivamente Keycloak](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Crear-usuarios-masivamente-Keycloak)
 * [Agregar URL al archivo Hosts en Windows - (Requerido para Instancia MEC Dev)](https://docs.google.com/document/d/1t-KX83uUGgpbi6l_U6-UDwWt9dMUzDVG6xjfRviaocA/edit?usp=sharing)
 * [Configurar logs de mysql y la rotacion de estos](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/mysql_logging)
