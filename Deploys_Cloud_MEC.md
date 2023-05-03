@@ -15,15 +15,20 @@
         * Verificar si hay pasos adicionales y coordinar con los desarrolladores en que momento deberían realizarse dichos pasos.
     * Actualizar credenciales de variables de entorno en los Jobs correspondientes:
         * Ingresar al Nombre del Job. 
-        * Ingresar a la parte de credenciales: ![image4.png](https://bitbucket.org/repo/AXy6RAB/images/3383957600-image4.png)
+        * Ingresar a la parte de credenciales: ![3383957600-image4](https://user-images.githubusercontent.com/130503579/236023482-47906e19-99b1-4b8d-9557-9c40038eaaf0.png)
+
 
         * Ingresar a las variables creadas solo para el job. Ej: Variables de entorno para el deploy del FE de carga:
 
-        ![image9.png](https://bitbucket.org/repo/AXy6RAB/images/2283794084-image9.png)
+        
+![2283794084-image9](https://user-images.githubusercontent.com/130503579/236023544-3af33345-d11f-4704-8ae1-8a1099051e3c.png)
+
        
         * Ingresamos a la carpeta de las credenciales globales del job:
         
-         ![image1.png](https://bitbucket.org/repo/AXy6RAB/images/3307338515-image1.png)        
+         
+![3307338515-image1](https://user-images.githubusercontent.com/130503579/236023594-edc47e8b-eeb9-49ee-bc5f-a8143630309e.png)
+ 
 
         * A partir de aquí podemos tomar 2 caminos:
             * **Opción 1**: Seleccionamos si deseamos crear una credencial nueva:
@@ -32,7 +37,8 @@
             * **Opción 2**: Seleccionamos una credencial que deseamos modificar:
                 * Actualizamos los datos.
                 * Seleccionamos Save.
-            ![image11.png](https://bitbucket.org/repo/AXy6RAB/images/2865392108-image11.png)
+            
+![2865392108-image11](https://user-images.githubusercontent.com/130503579/236023708-658bb0ca-0b62-4a5f-a400-b29716bd32b6.png)
 
 
 
@@ -67,43 +73,49 @@
         * Realizar los cambios en los **FF** (Feature Flags) si los hubiere en las Bases de Datos correspondientes. Este paso puede realizarse al comienzo o al final del deploy.
         * Verificar si hay pasos adicionales y coordinar con los desarrolladores en que momento deberían realizarse dichos pasos.
     * Una vez obtenido el tag se debe acceder al job de deploy:
+![2522563838-image2](https://user-images.githubusercontent.com/130503579/236023804-022cd1f3-510c-40ce-9c69-11132e31739c.png)
 
-    ![image2.png](https://bitbucket.org/repo/AXy6RAB/images/2522563838-image2.png)
+    
 
     * Si se desea actualizar las variables de entorno del Front End debemos actualizar un archivo utilizado para la creación del contenedor de docker. Para actualizar debemos:
         * Entrar a SD-Frontend.
         * Ingresar a la parte de credenciales:
-        ![image4.png](https://bitbucket.org/repo/AXy6RAB/images/3383957600-image4.png)
+      ![3383957600-image4](https://user-images.githubusercontent.com/130503579/236024025-360a7875-b31f-432d-967e-3682da7a0113.png)
+
 
         * Entrar en :
+![1725943854-image12](https://user-images.githubusercontent.com/130503579/236024102-d5c3de33-8862-460c-ae6f-3f5079d12066.png)
 
-        ![image12.png](https://bitbucket.org/repo/AXy6RAB/images/1725943854-image12.png)
+
 
         * Debemos ingresar a:
 
-        ![image1.png](https://bitbucket.org/repo/AXy6RAB/images/1269451974-image1.png)
+![1269451974-image1](https://user-images.githubusercontent.com/130503579/236024267-9ec0cd37-fb58-4366-afad-a4c5433c5780.png)
+       
 
         * Luego ingresamos al archivo del ambiente donde deseamos cambiar las variables de entorno:
         
-        ![image3.png](https://bitbucket.org/repo/AXy6RAB/images/3972766524-image3.png)
+      
+![3972766524-image3](https://user-images.githubusercontent.com/130503579/236024461-9866fd52-62e8-4a1f-b9a1-93168c8a2c40.png)
 
 
         * Seleccionamos `Update`:
        
-        ![image8.png](https://bitbucket.org/repo/AXy6RAB/images/1761659438-image8.png)
+![1761659438-image8](https://user-images.githubusercontent.com/130503579/236024584-44d998a9-7de6-4212-a572-e393bf4e8ccb.png)
 
-
+        
         * Luego seleccionamos `Replace` y subimos el archivo .env cambiado con sus nuevos valores:
 
-        ![image5.png](https://bitbucket.org/repo/AXy6RAB/images/2287416790-image5.png)
+      
+![2287416790-image5](https://user-images.githubusercontent.com/130503579/236024712-5c0c16d4-a53c-4187-abee-7f0412ffae95.png)
+ 
 
     * Luego de actualizar las variables podemos realizar la construcción  del contenedor colocando el tag y el ambiente a crear.
+![1591738707-image10](https://user-images.githubusercontent.com/130503579/236024829-57d5c4e2-c91d-4098-b39b-869ae9a684d1.png)
 
-    ![image10.png](https://bitbucket.org/repo/AXy6RAB/images/1591738707-image10.png)![image10.png](https://bitbucket.org/repo/AXy6RAB/images/1958042836-image10.png)
-
+   
     * Una vez finalizada la creación del tag, se procede a ingresar a la VPN para poder entrar a los servidores:
-
-    ![image7.png](https://bitbucket.org/repo/AXy6RAB/images/3350729886-image7.png)
+![3350729886-image7](https://user-images.githubusercontent.com/130503579/236024945-256930d3-09ef-41c5-8ff8-297aa1440a45.png)
 
 
     * Una vez conectado a la VPN debemos ir a la instancia(Backend o Frontend). Obs:
