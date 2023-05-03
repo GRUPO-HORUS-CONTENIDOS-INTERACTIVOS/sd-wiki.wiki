@@ -62,7 +62,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Conexión de JProfiler con la JVM de la instancia de testing](https://docs.google.com/document/d/1FQ2_i2uw-YwYnhUNvDeHvJ-ctTSiq4xy/edit)
 
 ### Analytics ###
-* [Instalación de Matomo en local](https://docs.google.com/document/d/1onttnto-L7b1S7k0tl3N6DBeU5uTRpPBI3g0hZKBzX8/edit#)
+* [Instalación de Matomo en local](https://docs.google.com/document/d/1ZwI8vP3c6Nw1_TpB2x7NNDMBHQc1-GtxbzVsrWy9ktg/edit)
 
 ## Configuraciones on-premise ##
 * [Servidor All-in-One MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/all_in_one_mec)
