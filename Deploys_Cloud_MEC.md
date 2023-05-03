@@ -38,7 +38,7 @@
                 * Actualizamos los datos.
                 * Seleccionamos Save.
             
-![2865392108-image11](https://user-images.githubusercontent.com/130503579/236023708-658bb0ca-0b62-4a5f-a400-b29716bd32b6.png)
+               ![2865392108-image11](https://user-images.githubusercontent.com/130503579/236023708-658bb0ca-0b62-4a5f-a400-b29716bd32b6.png)
 
 
 
@@ -73,49 +73,49 @@
         * Realizar los cambios en los **FF** (Feature Flags) si los hubiere en las Bases de Datos correspondientes. Este paso puede realizarse al comienzo o al final del deploy.
         * Verificar si hay pasos adicionales y coordinar con los desarrolladores en que momento deberían realizarse dichos pasos.
     * Una vez obtenido el tag se debe acceder al job de deploy:
-![2522563838-image2](https://user-images.githubusercontent.com/130503579/236023804-022cd1f3-510c-40ce-9c69-11132e31739c.png)
+        ![2522563838-image2](https://user-images.githubusercontent.com/130503579/236023804-022cd1f3-510c-40ce-9c69-11132e31739c.png)
 
     
 
     * Si se desea actualizar las variables de entorno del Front End debemos actualizar un archivo utilizado para la creación del contenedor de docker. Para actualizar debemos:
         * Entrar a SD-Frontend.
         * Ingresar a la parte de credenciales:
-      ![3383957600-image4](https://user-images.githubusercontent.com/130503579/236024025-360a7875-b31f-432d-967e-3682da7a0113.png)
+          ![3383957600-image4](https://user-images.githubusercontent.com/130503579/236024025-360a7875-b31f-432d-967e-3682da7a0113.png)
 
 
         * Entrar en :
-![1725943854-image12](https://user-images.githubusercontent.com/130503579/236024102-d5c3de33-8862-460c-ae6f-3f5079d12066.png)
+          ![1725943854-image12](https://user-images.githubusercontent.com/130503579/236024102-d5c3de33-8862-460c-ae6f-3f5079d12066.png)
 
 
 
         * Debemos ingresar a:
 
-![1269451974-image1](https://user-images.githubusercontent.com/130503579/236024267-9ec0cd37-fb58-4366-afad-a4c5433c5780.png)
+         ![1269451974-image1](https://user-images.githubusercontent.com/130503579/236024267-9ec0cd37-fb58-4366-afad-a4c5433c5780.png)
        
 
         * Luego ingresamos al archivo del ambiente donde deseamos cambiar las variables de entorno:
         
       
-![3972766524-image3](https://user-images.githubusercontent.com/130503579/236024461-9866fd52-62e8-4a1f-b9a1-93168c8a2c40.png)
+          ![3972766524-image3](https://user-images.githubusercontent.com/130503579/236024461-9866fd52-62e8-4a1f-b9a1-93168c8a2c40.png)
 
 
         * Seleccionamos `Update`:
        
-![1761659438-image8](https://user-images.githubusercontent.com/130503579/236024584-44d998a9-7de6-4212-a572-e393bf4e8ccb.png)
+          ![1761659438-image8](https://user-images.githubusercontent.com/130503579/236024584-44d998a9-7de6-4212-a572-e393bf4e8ccb.png)
 
         
         * Luego seleccionamos `Replace` y subimos el archivo .env cambiado con sus nuevos valores:
 
       
-![2287416790-image5](https://user-images.githubusercontent.com/130503579/236024712-5c0c16d4-a53c-4187-abee-7f0412ffae95.png)
+          ![2287416790-image5](https://user-images.githubusercontent.com/130503579/236024712-5c0c16d4-a53c-4187-abee-7f0412ffae95.png)
  
 
     * Luego de actualizar las variables podemos realizar la construcción  del contenedor colocando el tag y el ambiente a crear.
-![1591738707-image10](https://user-images.githubusercontent.com/130503579/236024829-57d5c4e2-c91d-4098-b39b-869ae9a684d1.png)
+          ![1591738707-image10](https://user-images.githubusercontent.com/130503579/236024829-57d5c4e2-c91d-4098-b39b-869ae9a684d1.png)
 
    
     * Una vez finalizada la creación del tag, se procede a ingresar a la VPN para poder entrar a los servidores:
-![3350729886-image7](https://user-images.githubusercontent.com/130503579/236024945-256930d3-09ef-41c5-8ff8-297aa1440a45.png)
+         ![3350729886-image7](https://user-images.githubusercontent.com/130503579/236024945-256930d3-09ef-41c5-8ff8-297aa1440a45.png)
 
 
     * Una vez conectado a la VPN debemos ir a la instancia(Backend o Frontend). Obs:
