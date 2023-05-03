@@ -24,8 +24,6 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 ## How To ##
 
 * [Crear un ambiente desde cero](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/sd_from_scratch)
-* [Actualizar Prototype]() (_pendiente_)
-* [Actualizar Dev]() (_pendiente_)
 * [Configuración de alertas](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/configuracion_de_alertas)
 * [CloudWatch - Configuración de agentes (Uso de memoria RAM) ](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/configuracion_de_agente)
 * [Unit Tests en React](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/unit_tests_en_react)
