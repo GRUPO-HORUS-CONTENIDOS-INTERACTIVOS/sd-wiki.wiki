@@ -75,7 +75,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Configuraciones de Graylog](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Configuraci%C3%B3n-de-Graylog)
 
 ## Documentación ##
-* [Autenticación SD](https://docs.google.com/document/d/1dcy0KxyG4xZT7zoEjSL-BOOI9M1XXo5zh3OyFe3yeXA/edit?usp=sharing)
+* [Autenticación SD](https://docs.google.com/document/d/1lCSjYT0jCiuIrLSEjdr2yXDI-nVvcQKu/edit#heading=h.gjdgxs)
 * [Certificado siembradigital.com.py](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Certificado-SSL-siembradigital.com.py)
 * [Siembra en el MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Siembra-en-el-MEC)
 * [Máquina virtual Capacitación](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/vm_de_capacitacion)
