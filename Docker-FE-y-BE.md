@@ -16,7 +16,7 @@ Las imágenes de **FE** son construidas de manera independiente para cada uno de
 
 Para el **BE** las imágenes son únicas pues la ejecución del mismo se hace mediante variables de configuración en el **application.properties**.
 
-Los Jobs de Jenkins se encuentran aquí: [Link al Repo](https://bitbucket.org/softwarenatura/sd-jenkins/src/master/docker_image_build/)
+Los Jobs de Jenkins se encuentran aquí: [Link al Repo](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-jenkins/tree/master/docker_image_build)
 
 Las imágenes de Docker son posteriormente almacenadas en nuestro repositorio en **AWS Elastic Container Registry**.
 
