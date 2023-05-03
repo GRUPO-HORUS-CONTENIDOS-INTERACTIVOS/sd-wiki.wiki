@@ -87,24 +87,23 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 ## Siembra Inteligente ##
 
 
-* [Esquema de la Base de Datos para el Data Warehouse de SI V2.0](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Esquema%20de%20Datos%20de%20Siembra%20Digital%20para%20Redshift%20V2.0)
-* [Configuración del DMS para realizar ELT RDS to Redshift](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Configuración%20del%20DMS)
-* [Esquema Google Analytics en Redshift](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Esquema%20de%20Google%20Analytics%20a%20Redshift)
-* [Transformaciones in situ (Redshift) para ELT](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Transformaciones%20in%20situ%20(Redshift)%20para%20ELT)
-* [Test de calidad sobre las tablas en el DW](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Test%20de%20Calidad%20de%20Datos%20en%20columnas%20para%20cada%20tabla%20del%20DW%20(Redshift))
-* [Test de Consistencia entre el esquema Google Analytics y el Data Warehouse](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Test%20de%20consistencia%20entre%20el%20esquema%20de%20Google%20Analytics%20y%20el%20Data%20Warehouse)
-* [Test de consistencia de datos para el esquema del DW (V2.0 para ELT)](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Test%20de%20consistencia%20de%20datos%20para%20el%20esquema%20del%20DW%20(V2.0%20para%20ELT))
-* [Control de Calidad en Pipelines de ETL y Data Warehouse](https://bitbucket.org/softwarenatura/sd-
-wiki/wiki/Control%20de%20Calidad%20en%20Pipelines%20de%20ETL%20y%20Data%20Warehouse)
+* [Esquema de la Base de Datos para el Data Warehouse de SI V2.0](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Esquema-de-Datos-de-Siembra-Digital-para-Redshift-V2.0)
+* [Configuración del DMS para realizar ELT RDS to Redshift](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Configuraci%C3%B3n-del-DMS)
+* [Esquema Google Analytics en Redshift](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Esquema-de-Google-Analytics-a-Redshift)
+* [Transformaciones in situ (Redshift) para ELT](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Transformaciones-in-situ-(Redshift)-para-ELT)
+* [Test de calidad sobre las tablas en el DW](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-Calidad-de-Datos-en-columnas-para-cada-tabla-del-DW-(Redshift))
+* [Test de Consistencia entre el esquema Google Analytics y el Data Warehouse](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-consistencia-entre-el-esquema-de-Google-Analytics-y-el-Data-Warehouse)
+* [Test de consistencia de datos para el esquema del DW (V2.0 para ELT)](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-consistencia-de-datos-para-el-esquema-del-DW-(V2.0-para-ELT))
+* [Control de Calidad en Pipelines de ETL y Data Warehouse](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Control-de-Calidad-en-Pipelines-de-ETL-y-Data-Warehouse)
 * [Implementacion de Reporte NLP con ElasticSearch](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Emplementaci%C3%B3n%20de%20reportes%20NLP)
 
 
 Deprecados
 
-* [Esquema de la Base de Datos para el Data Warehouse de SI V1.0](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Esquema%20del%20DW%20para%20Siembra%20Inteligente%20(modelo%20dimensional)%20V1.0)
-* [Test de consistencia de datos entre base de datos de Siembra Digital y Data Warehouse](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Test%20de%20consistencia%20de%20datos%20entre%20Data%20Warehouse%20y%20la%20base%20de%20datos%20de%20Siembra%20Digital)
-* [Esquema de Datos de Siembra Digital para Redshift (Staging Area)](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Esquema%20de%20Datos%20de%20Siembra%20Digital%20para%20Redshift%20(Staging%20Area)
+* [Esquema de la Base de Datos para el Data Warehouse de SI V1.0](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Esquema-del-DW-para-Siembra-Inteligente-(modelo-dimensional)-V1.0)
+* [Test de consistencia de datos entre base de datos de Siembra Digital y Data Warehouse](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Test-de-consistencia-de-datos-entre-Data-Warehouse-y-la-base-de-datos-de-Siembra-Digital)
+* [Esquema de Datos de Siembra Digital para Redshift (Staging Area)](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Esquema-de-Datos-de-Siembra-Digital-para-Redshift-(Staging-Area))
 )
-* [Creación del Data Warehouse de SI - Preprod](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Creaci%C3%B3n%20del%20Data%20Warehouse%20de%20SI%20-%20Preprod)
-* [ETL con AWS Glue + Redshift](https://bitbucket.org/softwarenatura/sd-wiki.git/wiki/si_etl.md)
-* [Flujo de datos por enviromenent](https://bitbucket.org/softwarenatura/sd-wiki/wiki/Flujo%20de%20datos%20para%20SI)
+* [Creación del Data Warehouse de SI - Preprod](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Creaci%C3%B3n-del-Data-Warehouse-de-SI---Preprod)
+* [ETL con AWS Glue + Redshift](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/si_etl)
+* [Flujo de datos por environment](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Flujo-de-datos-para-SI)
