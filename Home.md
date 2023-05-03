@@ -43,7 +43,7 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Configurar logs de mysql y la rotacion de estos](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/mysql_logging)
 * [Soporte para ETL del MEC](https://docs.google.com/document/d/1CWLmIf331sEO3Rr9z0Twkn6Fp5JadfJg/edit?rtpof=true)
 * [Presentación de ETL](https://docs.google.com/presentation/d/11GTMZOpC7DnsM2_uTr4AU4Iuc_z9DlhE/edit#slide=id.p1)
-* [Cambiar conexion HTTPS por SSH en Bitbucket](https://docs.google.com/document/d/1NGnEsrdb0-LJ73HuJdtOMuEQ8VbdxEzrx4VrAwTBUxg/edit?usp=sharing)
+* [Cambiar conexion HTTPS por SSH en Bitbucket](https://docs.google.com/document/d/1zbBhZdnX5Yr5IxAiHXjc0rzk57dOMWsf/edit?usp=sharing&ouid=117442488920834058518&rtpof=true&sd=true)
 * [Docker](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/Docker-FE-y-BE)
 * [Onboarding CEDI/SD](https://docs.google.com/presentation/d/1KRmZr94SSl1JcDw4XDvpMt3qtiLbI6fq/edit#slide=id.p1)
 * [Crear usuario administrador](https://docs.google.com/document/d/1_qEWmfu728agZ72_s_UTGpnN0rmyqKrg2kM4sgnXUN4)
