@@ -14,11 +14,10 @@ SIEMBRA es un programa educativo integral que propone un currículum planificado
 * [Configuraciones de Entrenamiento](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/entrenamiento_config)
 * [Configuraciones de Producción](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/produccion_config)
 * [Monitoreo del sistema](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/monitoreo_del_sistema)
-* [Gitflow](https://docs.google.com/document/d/1HUGv-4OoW_4SYd6lNKnenJEhdHXtznei/edit#)
 * [Estados Feature Flags](https://docs.google.com/document/d/1jcWxaxl9Yy0DhCEmypg3JstY716_T2RA/edit#)
 * [Ambientes de Siembra Digital y el MEC](https://github.com/GRUPO-HORUS-CONTENIDOS-INTERACTIVOS/sd-wiki/wiki/ambiente_siembra_digital_mec)
 * [Variables de entorno y FF para Produccion](https://docs.google.com/document/d/1Q774GuBkQS49bPU6ihi-ZOooaMDREYmyfDL2S1jQFds/edit?usp=sharing)
-* [Proceso para Release: Crear Tag y otros](https://docs.google.com/document/d/1HUGv-4OoW_4SYd6lNKnenJEhdHXtznei/edit#)
+* [Proceso para Release: Crear Tag, Gitflow y otros](https://docs.google.com/document/d/1HUGv-4OoW_4SYd6lNKnenJEhdHXtznei/edit#)
 * [Proceso de Carga de Matrices de Capacidades](https://docs.google.com/document/d/1XZAUx-zI9stHfUxmLU0AbstumgR1Pp0f/edit#heading=h.gjdgxs)
 
 
