@@ -1,4 +1,4 @@
-# Ambiente Pre-Producción
+# Ambiente Carga
 La función de este ambiente es ser utilizado por el equipo carga para realizar pruebas.
 
 ---
