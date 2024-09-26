@@ -25,11 +25,11 @@ Las instancias en donde se ejecuta la plataforma del ambiente **Producción** se
 
 | Nombre | Tipo de Instancia | Avalability Zone | Repositorio |
 | --------|---------|-------|------|
-| sd-preprod-frontend | t2.medium | us-east-1b | **sd-ui-prototype/** MASTER |
-| sd-preprod-backend | t2.medium | us-east-1b | **sd-backend-prototype/** MASTER |
-| sd-preprod-dev-frontend | t2.medium | us-east-1b | **sd-ui/** MASTER |
-| sd-preprod-dev-backend | t2.medium | us-east-1b | **sd-backend/** MASTER |
-| sd-preprod-drupal | t2.medium | us-east-1c | **sd-docker-drupal8** |
+| sd-prod-frontend | t2.medium | us-east-1b | **sd-ui-prototype/** MASTER |
+| sd-prod-backend | t2.medium | us-east-1b | **sd-backend-prototype/** MASTER |
+| sd-prod-dev-frontend | t2.medium | us-east-1b | **sd-ui/** MASTER |
+| sd-prod-dev-backend | t2.medium | us-east-1b | **sd-backend/** MASTER |
+| sd-prod-drupal | t2.medium | us-east-1c | **sd-docker-drupal8** |
 
 
 ### Configuraciones Generales
